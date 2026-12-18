@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.unpkg.com/wrangler/config-schema.json",
+  "name": "test",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "moja-baza",
+      "database_id": "34333147-4c5a-4ba4-826f-cd1bbd520d9e"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  }
+}
